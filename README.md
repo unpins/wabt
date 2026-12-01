@@ -94,8 +94,6 @@ The [Releases](https://github.com/unpins/wabt/releases) page has standalone bina
 - **`libwasm` is not built.** Upstream builds the wasm C API as a shared
   library alongside the programs; this package ships one self-contained binary and nothing
   beside it, and none of the twelve programs link it.
-- **Windows** is built with mingw: wabt is portable C++17 with no external
-  dependency, so it cross-compiles as-is.
 - **Not included:** WASI in `wasm-interp` (`--wasi`, `--env`, `--dir` answer
   `wasi support not compiled in`). Upstream leaves its uvwasi-based WASI
   support off by default, and nixpkgs does not turn it on.
